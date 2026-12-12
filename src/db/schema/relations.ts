@@ -2,6 +2,7 @@ import { relations } from "drizzle-orm";
 import { actionPlans } from "./action-plans";
 import { user } from "./auth";
 import { classes, teacherClasses } from "./classes";
+import { studentHandoverNotes } from "./handover-notes";
 import { students } from "./students";
 
 export const classesRelations = relations(classes, ({ many }) => ({
@@ -17,6 +18,12 @@ export const teacherClassesRelations = relations(teacherClasses, ({ one }) => ({
 export const studentsRelations = relations(students, ({ one, many }) => ({
     class: one(classes, { fields: [students.classId], references: [classes.id] }),
     actionPlans: many(actionPlans),
+    handoverNote: one(studentHandoverNotes),
+}));
+
+export const studentHandoverNotesRelations = relations(studentHandoverNotes, ({ one }) => ({
+    student: one(students, { fields: [studentHandoverNotes.studentId], references: [students.id] }),
+    author: one(user, { fields: [studentHandoverNotes.authorId], references: [user.id] }),
 }));
 
 export const actionPlansRelations = relations(actionPlans, ({ one }) => ({

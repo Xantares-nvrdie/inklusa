@@ -294,3 +294,38 @@ html[data-soft-keyboard="open"] .above-bottom-nav {
         scroll-behavior: auto !important;
     }
 }
+
+/* ---------- Print layout (A4 Student Handover Report) ---------- */
+@page {
+    size: A4 portrait;
+    margin: 14mm;
+}
+
+@media print {
+    html,
+    body {
+        background: #ffffff;
+        color: #111827;
+        overflow: visible;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .bg-canvas,
+    .bg-grid {
+        background-image: none;
+        background-color: #ffffff;
+    }
+
+    .glass {
+        background: #ffffff;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        box-shadow: none;
+    }
+
+    .print-avoid-break {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}

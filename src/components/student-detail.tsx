@@ -1,6 +1,6 @@
 "use client";
 
-import { AlertTriangle, Plus, Sparkles, UserRound, Users } from "lucide-react";
+import { AlertTriangle, FileText, Plus, Sparkles, UserRound, Users } from "lucide-react";
 import { useEffect, useState } from "react";
 import { PlanCard } from "@/components/plan-card";
 import { BackLink } from "@/components/ui/back-link";
@@ -96,13 +96,25 @@ export function StudentDetail({ id }: { id: string }) {
                             </p>
                         </div>
                     </div>
-                    <ButtonLink
-                        href={`/quick-check${!isGeneral ? `?student=${id}` : ""}`}
-                        className="w-full sm:w-auto text-center justify-center gap-2 shrink-0"
-                    >
-                        <Plus size={16} aria-hidden="true" />
-                        <span>{t.students.newQuickCheck}</span>
-                    </ButtonLink>
+                    <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:items-center shrink-0">
+                        {!isGeneral && (
+                            <ButtonLink
+                                href={`/students/${id}/handover`}
+                                variant="outline"
+                                className="w-full sm:w-auto text-center justify-center gap-2"
+                            >
+                                <FileText size={16} aria-hidden="true" />
+                                <span>{t.students.handoverReport}</span>
+                            </ButtonLink>
+                        )}
+                        <ButtonLink
+                            href={`/quick-check${!isGeneral ? `?student=${id}` : ""}`}
+                            className="w-full sm:w-auto text-center justify-center gap-2"
+                        >
+                            <Plus size={16} aria-hidden="true" />
+                            <span>{t.students.newQuickCheck}</span>
+                        </ButtonLink>
+                    </div>
                 </div>
             </div>
 

@@ -52,7 +52,7 @@ export function MobileTabBar({ items, label }: { items: TabItem[]; label: string
     return (
         <nav
             aria-label={label}
-            className="mobile-tab-bar fixed inset-x-3 bottom-nav-offset z-50 mx-auto max-w-md rounded-[1.35rem] border border-line/70 bg-surface/95 p-1.5 shadow-lift backdrop-blur-md transition-[transform,opacity] duration-300 md:hidden"
+            className="mobile-tab-bar fixed inset-x-3 bottom-nav-offset z-50 mx-auto max-w-md rounded-[1.35rem] border border-line/70 bg-surface/95 p-1.5 shadow-lift backdrop-blur-md transition-[transform,opacity] duration-300 md:hidden print:hidden"
         >
             <ul className="grid" style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}>
                 {items.map(({ href, label: itemLabel, shortLabel, Icon, active }) => (

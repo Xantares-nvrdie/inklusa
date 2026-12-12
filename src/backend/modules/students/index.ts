@@ -41,6 +41,43 @@ const studentsModule = new Elysia({ prefix: "/students", tags: ["Students"] })
         detail: { summary: "Add a new student to a class" },
     })
     .get(
+        "/:id/handover",
+        async ({ user, params, query, set }) => {
+            const report = await StudentService.getHandoverReport(params.id, user.name, {
+                from: query.from,
+                to: query.to,
+            });
+            if (!report) {
+                set.status = 404;
+                return { message: "Student not found" };
+            }
+            return report;
+        },
+        {
+            auth: true,
+            params: StudentModel.params,
+            query: StudentModel.handoverQuery,
+            detail: { summary: "Get aggregated student handover report" },
+        },
+    )
+    .put(
+        "/:id/handover-note",
+        async ({ user, params, body, set }) => {
+            const saved = await StudentService.upsertHandoverNote(params.id, user.id, body);
+            if (!saved) {
+                set.status = 404;
+                return { message: "Student not found" };
+            }
+            return saved;
+        },
+        {
+            auth: true,
+            params: StudentModel.params,
+            body: StudentModel.handoverNoteBody,
+            detail: { summary: "Save or update teacher handover note for a student" },
+        },
+    )
+    .get(
         "/:id",
         async ({ params, set }) => {
             const row = await StudentService.getById(params.id);

@@ -10,10 +10,10 @@ export default async function AppLayout({ children }: { children: React.ReactNod
 
     return (
         // overflow-x-clip (not hidden) so the sticky header and action bars keep working.
-        <div className="bg-canvas relative min-h-dvh overflow-x-clip">
-            <div className="bg-grid pointer-events-none absolute inset-0 -z-10" aria-hidden="true" />
+        <div className="bg-canvas relative min-h-dvh overflow-x-clip print:min-h-0 print:bg-white">
+            <div className="bg-grid pointer-events-none absolute inset-0 -z-10 print:hidden" aria-hidden="true" />
             <AppNav name={session.user.name} image={session.user.image} />
-            <main className="relative mx-auto w-full max-w-6xl px-4 pt-5 pb-bottom-nav sm:px-5 sm:pt-8 md:pt-10 md:pb-12">
+            <main className="relative mx-auto w-full max-w-6xl px-4 pt-5 pb-bottom-nav sm:px-5 sm:pt-8 md:pt-10 md:pb-12 print:max-w-none print:p-0">
                 {children}
             </main>
         </div>

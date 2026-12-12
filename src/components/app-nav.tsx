@@ -28,7 +28,7 @@ export function AppNav({ name, image }: { name: string; image?: string | null })
 
     return (
         <>
-            <header className="sticky top-0 z-40 border-b border-line/70 glass pt-safe">
+            <header className="sticky top-0 z-40 border-b border-line/70 glass pt-safe print:hidden">
                 <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:h-16 sm:px-5">
                     <Logo href="/dashboard" />
                     <nav className="hidden items-center gap-1 md:flex" aria-label="App">

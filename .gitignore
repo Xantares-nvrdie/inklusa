@@ -13,6 +13,7 @@
 /.nyc_output
 
 
+/jmeter/*
 # next.js & build output
 /.next/
 /out/
@@ -69,3 +70,9 @@ Thumbs.db
 
 *.MD
 !README.md
+
+# presentation & archive files
+*.pdf
+*.figcraft
+jmeter.zip
+

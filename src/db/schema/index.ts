@@ -7,6 +7,7 @@ export * from "./auth";
 export * from "./classes";
 // Enums
 export * from "./enums";
+export * from "./handover-notes";
 // Admin-managed knowledge base
 export * from "./knowledge";
 // Drizzle relations (required for with:{} eager loading)

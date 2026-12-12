@@ -35,6 +35,57 @@ export interface TranslationDict {
         noStudentsInClass: string;
         save: string;
         noData: string;
+        handoverReport: string;
+    };
+    handover: {
+        backToProfile: string;
+        title: string;
+        subtitle: string;
+        disclaimer: string;
+        printBtn: string;
+        saveNoteBtn: string;
+        savingNote: string;
+        noteSaved: string;
+        noteSaveError: string;
+        loadError: string;
+        periodLabel: string;
+        periodAll: string;
+        period30Days: string;
+        periodSemester: string;
+        academicPeriodLabel: string;
+        academicPeriodPlaceholder: string;
+        preparedBy: string;
+        printedOn: string;
+        classLabel: string;
+        totalPlans: string;
+        completedReflections: string;
+        effectivenessRate: string;
+        topBarriersTitle: string;
+        effectiveTitle: string;
+        effectiveEmpty: string;
+        ineffectiveTitle: string;
+        ineffectiveEmpty: string;
+        workedRatio: string;
+        teacherNoteTitle: string;
+        teacherNoteHint: string;
+        teacherNotePlaceholder: string;
+        teacherNoteEmptyPrint: string;
+        lastUpdatedBy: string;
+        recentHistoryTitle: string;
+        recentHistoryEmpty: string;
+        colDate: string;
+        colBarrier: string;
+        colStrategy: string;
+        colResult: string;
+        signOutgoing: string;
+        signIncoming: string;
+        statusPlanned: string;
+        statusTrying: string;
+        statusCompleted: string;
+        resultVeryHelpful: string;
+        resultHelpful: string;
+        resultSomeChange: string;
+        resultNotHelpful: string;
     };
     footer: {
         disclaimer: string;
@@ -334,6 +385,60 @@ export const translations: Record<Locale, TranslationDict> = {
             noStudentsInClass: "No students in this class yet.",
             save: "Save",
             noData: "No data yet.",
+            handoverReport: "Handover Report",
+        },
+        handover: {
+            backToProfile: "← Back to Student Profile",
+            title: "Student Support Handover Report",
+            subtitle: "Classroom observation summary & UDL strategy guide for class transition",
+            disclaimer:
+                "Non-diagnostic document: contains classroom behavior observations and UDL strategies, not a medical or clinical diagnosis.",
+            printBtn: "Print / Save PDF",
+            saveNoteBtn: "Save Note",
+            savingNote: "Saving...",
+            noteSaved: "Handover note saved.",
+            noteSaveError: "Failed to save handover note.",
+            loadError: "Unable to load handover report.",
+            periodLabel: "Time range",
+            periodAll: "All Time",
+            period30Days: "Last 30 Days",
+            periodSemester: "Last 6 Months",
+            academicPeriodLabel: "Academic Period",
+            academicPeriodPlaceholder: "e.g. Semester 1 • 2026/2027",
+            preparedBy: "Prepared by",
+            printedOn: "Printed on",
+            classLabel: "Class",
+            totalPlans: "Total Interventions",
+            completedReflections: "Completed Reflections",
+            effectivenessRate: "Success Rate",
+            topBarriersTitle: "Most Frequent Observed Barriers",
+            effectiveTitle: "Strategies That Worked Well",
+            effectiveEmpty: "No reflected strategies with ≥50% effectiveness in this period yet.",
+            ineffectiveTitle: "Strategies Needing Adjustment",
+            ineffectiveEmpty: "No low-effectiveness strategies recorded in this period.",
+            workedRatio: "helpful",
+            teacherNoteTitle: "Homeroom Teacher / GPK Handover Notes",
+            teacherNoteHint:
+                "Add practical daily tips for the next teacher (e.g. seating preference, focus cues, preferred way to receive instructions).",
+            teacherNotePlaceholder:
+                "Example: Focuses best near the front-left window, responds well to visual checklists before independent work...",
+            teacherNoteEmptyPrint: "No additional handover notes recorded.",
+            lastUpdatedBy: "Last updated by",
+            recentHistoryTitle: "Recent Intervention Log",
+            recentHistoryEmpty: "No interventions recorded in this period.",
+            colDate: "Date",
+            colBarrier: "Observed Barrier",
+            colStrategy: "UDL Strategy",
+            colResult: "Outcome",
+            signOutgoing: "Outgoing Homeroom / Subject Teacher",
+            signIncoming: "Receiving Teacher / Special Education Teacher (GPK)",
+            statusPlanned: "Planned",
+            statusTrying: "Trying",
+            statusCompleted: "Completed",
+            resultVeryHelpful: "Very Helpful",
+            resultHelpful: "Helpful",
+            resultSomeChange: "Some Change",
+            resultNotHelpful: "Not Helpful",
         },
         footer: {
             disclaimer: "A decision-support tool for teachers. INKLUSA does not diagnose students.",
@@ -641,6 +746,60 @@ export const translations: Record<Locale, TranslationDict> = {
             noStudentsInClass: "Belum ada siswa di kelas ini.",
             save: "Simpan",
             noData: "Belum ada data.",
+            handoverReport: "Laporan Serah Terima",
+        },
+        handover: {
+            backToProfile: "← Kembali ke Profil Siswa",
+            title: "Laporan Serah Terima Dukungan Belajar",
+            subtitle: "Ringkasan observasi kelas & panduan strategi UDL untuk serah terima kenaikan kelas",
+            disclaimer:
+                "Dokumen non-diagnostik: berisi catatan observasi perilaku kelas dan strategi UDL, bukan diagnosis medis maupun klinis.",
+            printBtn: "Cetak / Simpan PDF",
+            saveNoteBtn: "Simpan Catatan",
+            savingNote: "Menyimpan...",
+            noteSaved: "Catatan serah terima berhasil disimpan.",
+            noteSaveError: "Gagal menyimpan catatan serah terima.",
+            loadError: "Gagal memuat laporan serah terima.",
+            periodLabel: "Rentang waktu",
+            periodAll: "Semua Waktu",
+            period30Days: "30 Hari Terakhir",
+            periodSemester: "6 Bulan Terakhir",
+            academicPeriodLabel: "Periode Ajaran",
+            academicPeriodPlaceholder: "Contoh: Semester Ganjil • 2026/2027",
+            preparedBy: "Disusun oleh",
+            printedOn: "Tanggal cetak",
+            classLabel: "Kelas",
+            totalPlans: "Total Intervensi",
+            completedReflections: "Refleksi Selesai",
+            effectivenessRate: "Tingkat Keberhasilan",
+            topBarriersTitle: "Pola Hambatan yang Paling Sering Muncul",
+            effectiveTitle: "Strategi yang Terbukti Efektif",
+            effectiveEmpty: "Belum ada strategi dengan tingkat keberhasilan ≥50% pada periode ini.",
+            ineffectiveTitle: "Strategi yang Perlu Penyesuaian",
+            ineffectiveEmpty: "Tidak ada strategi berskor rendah pada periode ini.",
+            workedRatio: "membantu",
+            teacherNoteTitle: "Catatan Serah Terima Wali Kelas / GPK",
+            teacherNoteHint:
+                "Tuliskan tips praktis harian untuk guru kelas berikutnya (misal: posisi duduk ideal, pemicu fokus, cara pemberian instruksi).",
+            teacherNotePlaceholder:
+                "Contoh: Lebih tenang dan fokus jika duduk di baris depan dekat jendela, sangat terbantu dengan checklist visual sebelum tugas mandiri...",
+            teacherNoteEmptyPrint: "Belum ada catatan tambahan dari wali kelas.",
+            lastUpdatedBy: "Terakhir diperbarui oleh",
+            recentHistoryTitle: "Riwayat Intervensi Terakhir",
+            recentHistoryEmpty: "Belum ada riwayat intervensi pada periode ini.",
+            colDate: "Tanggal",
+            colBarrier: "Hambatan Teramati",
+            colStrategy: "Strategi UDL",
+            colResult: "Hasil",
+            signOutgoing: "Wali Kelas / Guru Penyusun",
+            signIncoming: "Wali Kelas / GPK Penerima",
+            statusPlanned: "Direncanakan",
+            statusTrying: "Sedang Dicoba",
+            statusCompleted: "Selesai",
+            resultVeryHelpful: "Sangat Membantu",
+            resultHelpful: "Membantu",
+            resultSomeChange: "Sedikit Perubahan",
+            resultNotHelpful: "Belum Membantu",
         },
         footer: {
             disclaimer: "Decision-support tool untuk guru. INKLUSA tidak mendiagnosis siswa.",
